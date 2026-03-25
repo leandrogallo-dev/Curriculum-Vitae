@@ -1,3 +1,3 @@
 # Curriculum-Vitae
-![cv1](DataAnalytcs/imgs/cvDataAnalytics1.jpg)
-![cv1](DataAnalytcs/imgs/cvDataAnalytics2.jpg)
+![cv1](Data-Analytcs/img/cvDataAnalytics1.jpg)
+![cv1](Data-Analytcs/img/cvDataAnalytics2.jpg)
