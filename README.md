@@ -1,2 +1,3 @@
 # Curriculum-Vitae
-Mi cv wacho, ojala pegar labubu lcdsm, QUIERO UN AUTOOOOOO
+![cv1](DataAnalytcs/imgs/cvDataAnalytics1.jpg)
+![cv1](DataAnalytcs/imgs/cvDataAnalytics2.jpg)
