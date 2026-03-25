@@ -1,0 +1,209 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[spanish]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{lmodern}
+\definecolor{grisOscuro}{HTML}{4A4A4A}
+
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\usepackage{tikz}
+
+\geometry{margin=2cm}
+\setlength{\parindent}{0pt}
+
+\titleformat{\section}
+  {\large\bfseries\color{grisOscuro}}
+  {}
+  {0pt}
+  {}
+  [\color{grisOscuro}\titlerule]
+
+% ===================== new command
+\definecolor{frontColor}{HTML}{00314c}
+\definecolor{backColor}{RGB}{200,200,200}
+
+\newcommand{\cvskill}[2]{
+  \textcolor{grisOscuro}{\textbf{#1}}\hfill
+  \grade{#2}
+}
+
+\newcommand{\grade}[1]{%
+    \begin{tikzpicture}
+    \fill[backColor] (0,0) rectangle (6,0.3);
+    \fill[frontColor] (0,0) rectangle (#1*1.2,0.3);
+    \end{tikzpicture}
+}
+% ===================== new command
+% ====================================================================================
+% ====================================================================================
+\begin{document}
+\color{grisOscuro}
+
+\begin{center}
+
+\noindent % Prevents indentation before the minipages
+\begin{minipage}{0.2\textwidth} % Minipage for the figure (left)
+    \includegraphics[width=0.93\linewidth]{Captura de pantalla 2026-03-07 113453.png}
+    \label{fig:your_label} % Optional label
+\end{minipage}\hfill % \hfill adds horizontal space to push the next minipage to the right
+\begin{minipage}{0.8\textwidth} % Minipage for the text (right)
+    \raggedright % Aligns text to the right within the minipage
+    {\fontsize{40}{45}\selectfont \textbf{LEANDRO GALLO }}
+    \centering Junior Data Analyst | SQL • Python • Power BI • Tableau \\
+    \vspace{4.95mm}
+    {\enspace\enspace\href{mailto:leandrogallo698@gmail.com}{leandrogallo698@gmail.com} 
+    | +54 2494670742 | \href{www.linkedin.com/in/galloleandro}{LinkedIn}} \\
+    {\enspace\enspace Nacionalidad: Argentino} \\
+\end{minipage}
+
+
+\end{center}
+
+
+\section*{HABILIDADES TÉCNICAS / DURAS}
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+    \textbf{Lenguajes y Consultas de Datos}
+    \begin{itemize}[noitemsep, leftmargin=0.5cm]
+        \item SQL (consultas complejas, agregaciones, análisis de datos)
+        \item Python (análisis y automatización)
+    \end{itemize}
+    
+    \textbf{Visualización de datos}
+    \begin{itemize}[noitemsep, leftmargin=0.5cm]
+        \item Power BI (modelado de datos y reportes)
+        \item Tableau (visualización y storytelling de datos)
+    \end{itemize}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.50\textwidth}
+    \textbf{Análisis y herramientas de datos}
+    \begin{itemize}[noitemsep, leftmargin=0.5cm]
+        \item Diseño de métricas y KPIs
+        \item Calidad y validación de datos
+        \item Desarrollo de dashboards
+        \item Excel avanzado (tablas dinámicas, análisis de datos, limpieza de datasets)
+    \end{itemize}
+    
+    \textbf{Control de versiones}
+    \begin{itemize}[noitemsep, leftmargin=0.5cm]
+        \item Git \& GitHub: \href{https://github.com/leandrogallo-dev}{github.com/leandrogallo-dev}
+    \end{itemize}
+\end{minipage}
+
+
+\section*{PROYECTOS / PORTAFOLIO}
+
+\href{https://github.com/leandrogallo-dev/data-analytics-dashboard}{\textbf{Data Analytics Dashboard}}
+
+Tecnologías: SQL, Power BI, Excel
+
+\begin{itemize}[noitemsep]
+    \item Diseño y desarrollo de un dashboard interactivo para el análisis de KPIs de negocio.
+    \item Extracción, limpieza y transformación de datos mediante consultas SQL.
+    \item Visualización de métricas clave como ingresos, tendencias temporales y rendimiento de productos.
+    \item Implementación de filtros dinámicos y segmentación para facilitar la toma de decisiones.
+\end{itemize}
+
+\vspace{0.5mm}
+
+\href{https://github.com/leandrogallo-dev/sanoyfresco-sales-analytics}{\textbf{SanoyFresco Sales Analytics}}
+
+Tecnologías: SQL Server, Power BI, Python, ETL
+
+\begin{itemize}[noitemsep]
+    \item Desarrollo de un proceso ETL para integración y limpieza de datos de ventas.
+    \item Análisis exploratorio de datos para detectar patrones de consumo y comportamiento de clientes.
+    \item Creación de dashboards en Power BI con métricas como ventas totales, crecimiento y productos más vendidos.
+    \item Generación de insights estratégicos automaticas mediante Python para la toma de decisiones comerciales.
+\end{itemize}
+
+\vspace{0.5mm}
+
+\href{https://github.com/leandrogallo-dev/Global-Sales-Data-Analytics}{\textbf{Global Sales Data Analytics}}
+
+Tecnologías: SQL, Excel, Power BI
+
+\begin{itemize}[noitemsep]
+    \item Análisis de un dataset global de ventas para identificar tendencias por región y categoría.
+    \item Creación de consultas SQL para agregaciones, rankings y análisis temporal.
+    \item Desarrollo de dashboards interactivos para visualizar performance de ventas a nivel global.
+    \item Identificación de oportunidades de mejora en mercados y segmentos específicos.
+\end{itemize}
+
+
+
+\section*{RESUMEN PROFESIONAL}
+
+Estudiante de Ingeniería en Sistemas con formación técnica en informática y enfoque en análisis de datos y visualización. Experiencia trabajando con bases de datos, análisis de información y herramientas tecnológicas para mejorar la toma de decisiones. Interesado en posiciones Junior Data Analyst / Business Intelligence donde pueda aplicar SQL, Excel, Python y visualización como Tableau o Power BI para transformar datos en información útil para el negocio.
+
+\section*{IDIOMAS}
+
+\cvskill{Español - Idioma nativo}{5}\\
+\cvskill{Inglés - Avanzado}{4}\\
+\cvskill{Italiano - Básico}{2}\\
+
+\section*{FORMACIÓN}
+
+\textbf{UNICEN, Tandil, Buenos Aires}\\
+Ingeniería en Sistemas \hfill 03/2025 – En curso \\
+
+\textbf{Escuela de Educación Técnica N°2 ``Ing. Felipe Senillosa'', Tandil, Buenos Aires}\\
+Técnico en Informática y Título Secundario \hfill 01/2021 – 11/2024 
+
+\section*{HISTORIAL LABORAL}
+
+\textbf{Redimec – Proveedor de Soluciones Tecnológicas} \hfill 06/2024 – 02/2025\\
+Multitarea o Multitasking \\
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+    \begin{itemize}[noitemsep, leftmargin=0.5cm]
+        \item Trabajo en equipo para facilitar el cumplimiento de objetivos.
+        \item Cumplimiento eficiente de las tareas asignadas.
+        \item Uso de sistemas informáticos, tecnológicos y bases de datos.
+    \end{itemize}
+\end{minipage}
+\hfill % Espacio elástico entre columnas
+\begin{minipage}[t]{0.45\textwidth}
+    \begin{itemize}[noitemsep, leftmargin=0.5cm]
+        \item Gestión de documentación y archivos.
+        \item Mantenimiento de la base de datos y registros.
+        \item Desarrollo de proyectos y programas.
+    \end{itemize}
+\end{minipage}
+
+
+\section*{HABILIDADES BLANDAS}
+
+\begin{minipage}[t]{0.48\textwidth}
+\begin{itemize}[noitemsep]
+\item Trabajo en equipo
+\item Capacidad de aprendizaje continuo
+\item Puntualidad y compromiso
+\item Desarrollo y mantenimiento de sistemas
+\item Resolución de problemas técnicos
+\end{itemize}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+\begin{itemize}[noitemsep]
+\item Atención al cliente
+\item Pensamiento lógico y analítico
+\item Habilidades sociales
+\item Organización y manejo de documentación técnica
+\end{itemize}
+\end{minipage}
+
+\end{document}
